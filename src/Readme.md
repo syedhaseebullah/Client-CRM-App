@@ -27,13 +27,13 @@ A sleek, responsive **Client Relationship Management (CRM)** web application bui
 
 ## 📸 Screenshots
 
-| Desktop Dashboard | Add / Edit Client Modal |
+| Desktop View | PC Modal View |
 | :---: | :---: |
-| ![Desktop View](./src/Assets/Design-on-PC.png) | ![Modal View](./src/Assets/Add-Project-on-PC.png) |
+| ![Desktop View](./src/Assets/Design-on-PC.png) | ![PC Modal View](./src/Assets/Add-Project-on-PC.png) |
 
-| Mobile Responsive View | Delete Confirmation |
+| Mobile View | Mobile Modal View |
 | :---: | :---: |
-| ![Mobile View](./src/Assets/Responsive-Design.png) | ![Delete Modal](./src/Assets/Add-Project-on-Mobile.png) |
+| ![Mobile View](./src/Assets/Responsive-Design.png) | ![Mobile Modal View](./src/Assets/Add-Project-on-Mobile.png) |
 
 ---
 

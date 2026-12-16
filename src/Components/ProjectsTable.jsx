@@ -29,7 +29,7 @@ function ProjectsTable(props) {
               <div className={`" w-fit px-2 py-1 rounded-2xl font-[550] text-[13px] flex items-center" ${e.Status === "Pending" ? "bg-[#FFF1CE] text-[#83540F]" : e.Status === "In Progress" ? "bg-[#E8F1FF] text-[#234D9D]" : "bg-[#E3F5EC] text-[#166241]"}`}>{e.Status}</div>
               <div className="flex justify-end gap-4">
                 <button
-                className="p-2 rounded-lg bg-slate-100 hover:bg-indigo-100 transition-colors cursor-pointer"
+                className="p-2 rounded-lg bg-slate-100 hover:bg-indigo-100 transition-all duration-150 cursor-pointer "
                   onClick={() => {
                     props.setEditData(e);
                     props.setIsModalOpen(true);
@@ -37,7 +37,7 @@ function ProjectsTable(props) {
                 ><i className="bx bx-pencil text-slate-600 text-lg"></i>
                 </button>
                 <button
-                className="p-2 rounded-lg bg-red-50 hover:bg-red-100 transition-colors cursor-pointer"
+                className="p-2 rounded-lg bg-red-50 hover:bg-red-100 transition-all duration-150 cursor-pointer"
                   onClick={() =>
                   window.confirm(`Are you sure you want to delete "${e.Title}" (${e.ClientName})? This action cannot be undone.`) ?  props.setProjects(props.projects.filter((item) => item.Id !== e.Id)) : props.projects 
                  }

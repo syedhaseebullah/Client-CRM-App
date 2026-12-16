@@ -22,7 +22,7 @@ function ProjectFilter(props) {
   {tabs.map((e) => {
     return (
       <button
-        className={`w-full text-center py-1 px-1 sm:py-1 sm:px-4 rounded-2xl transition-colors ease-initial duration-20 cursor-pointer ${props.activeTab === e ? "bg-[#4F46E5] text-white" : "text-[#47546B] hover:text-black"}`}
+        className={`w-full text-center py-1 px-1 sm:py-1 sm:px-4 rounded-2xl transition-all duration-200 cursor-pointer ${props.activeTab === e ? "bg-[#4F46E5] text-white" : "text-[#47546B] hover:text-slate-900 hover:bg-white/60"}`}
         key={e}
         onClick={() => props.setActiveTab(e)}
       >
